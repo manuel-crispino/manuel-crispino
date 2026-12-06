@@ -128,19 +128,6 @@ My personal development portfolio, showcasing practical software projects, web a
 
 🔗 [manuelcrispino.dev](https://manuelcrispino.dev)
 
-## 📊 GitHub Analytics
-
-### 💻 Most Used Programming Languages
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=manuel-crispino&layout=donut&theme=tokyonight&hide_border=true&langs_count=8)](https://github.com/manuel-crispino?tab=repositories)
-
-### ⚡ GitHub Statistics
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=manuel-crispino&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)](https://github.com/manuel-crispino)
-
-### 📈 Contribution Activity
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=manuel-crispino&theme=tokyo-night&hide_border=true&area=true)](https://github.com/manuel-crispino)
 
 ---
 
