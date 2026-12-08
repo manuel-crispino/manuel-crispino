@@ -35,7 +35,7 @@ My main focus is backend development and software engineering with **Java** and 
 ### ☕🐍 Java, Python & Software Engineering
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python]([https://shields.io](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54))
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![OOP](https://img.shields.io/badge/Object--Oriented_Programming-2C3E50?style=flat-square)
 ![Algorithms](https://img.shields.io/badge/Data_Structures_&_Algorithms-6A5ACD?style=flat-square)
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
