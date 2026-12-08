@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Manuel Crispino
 
-### Software Developer | Java & Backend Engineering | 42 Piscine Graduate
+### Software Developer | Java, Python & Backend Engineering | 42 Piscine Graduate
 
 🇪🇸 Vigo, Spain · 🌍 Open to Remote & Hybrid Opportunities
 
@@ -18,7 +18,7 @@ My journey combines practical Full-Stack development experience with low-level p
 
 🎓 **42 Piscine Graduate** — Successfully completed the intensive C programming and Unix Shell bootcamp. Developed strong foundations in problem-solving, memory management, algorithms, debugging and Unix environments.
 
-☕ **My current direction is Java Software Engineering.** I'm investing in Java, Object-Oriented Programming, backend development, databases and enterprise application architecture.
+☕🐍 **My current direction is Java & Python Software Engineering.** I'm investing in Java (Object-Oriented Programming, Spring ecosystem, enterprise architecture) alongside Python (type-safe scripting, algorithms, automation and backend tooling).
 
 🎯 My goal is to grow into a well-rounded Software Engineer capable of developing complete applications, from backend services and database architecture to modern frontend interfaces.
 
@@ -30,22 +30,23 @@ Currently preparing for a **Higher Vocational Degree in DAM (Desarrollo de Aplic
 
 ## 🎯 Current Learning Path
 
-My main focus is the modern Java enterprise ecosystem.
+My main focus is backend development and software engineering with **Java** and **Python**.
 
-### ☕ Java & Software Engineering
+### ☕🐍 Java, Python & Software Engineering
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://shields.io)
 ![OOP](https://img.shields.io/badge/Object--Oriented_Programming-2C3E50?style=flat-square)
 ![Algorithms](https://img.shields.io/badge/Data_Structures_&_Algorithms-6A5ACD?style=flat-square)
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 
-- Java fundamentals and advanced OOP
-- Collections, generics and data structures
-- Algorithms and problem-solving
+- Java & Python core fundamentals and Object-Oriented Programming
+- Type safety, generics, collections and data structures
+- Algorithms, string parsing and problem-solving from scratch
 - Exception handling and custom utilities
-- Unit testing and clean code
-- Maven and project organization
+- Unit testing (`JUnit` / `assert`) and clean code
+- Maven and modular project organization
 
 ### ⚙️ Backend & Enterprise Development
 
@@ -116,11 +117,13 @@ I believe strong software engineers should understand both **how to build applic
 
 ## 🚀 Featured Projects
 
-### ☕ Java Fundamentals
+### ☕🐍 Java & Python Fundamentals
 
 My current software engineering learning journey.
 
-A collection of Java exercises focused on rebuilding core utilities, understanding language fundamentals, practicing OOP and implementing solutions under strict constraints with automated tests.
+A dual-language collection of 42-style exercises in **Java** and **Python**, focused on rebuilding core utilities (such as `printf` format parsers) from scratch, mastering language fundamentals, practicing OOP and type safety, and validating edge cases with automated tests.
+
+🔗 [https://github.com](https://github.com)
 
 ### 🌐 MC Software Lab
 
@@ -128,19 +131,19 @@ My personal development portfolio, showcasing practical software projects, web a
 
 🔗 [manuelcrispino.dev](https://manuelcrispino.dev)
 
-
 ---
 
 ## 🌱 My Goal
 
 To become a versatile Software Engineer with strong foundations in:
 
-**Java · Spring Boot · Backend Architecture · SQL · Databases · React · Angular · Software Design**
-
-I'm continuously learning, building projects and improving my engineering skills.
+**Java · Python · Spring Boot · Backend Architecture · SQL · Databases · React · Angular · Software Design**
 
 ---
 
-### ✨ My Technical Philosophy 
+<h3 align="center">✨ My Technical Learning</h3>
 
-*Understand the fundamentals. Build with purpose. Keep improving.* 🚀
+<p align="center">
+  <em>Understand the fundamentals. Build with purpose. Keep improving.</em> 🚀
+</p>
+
