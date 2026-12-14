@@ -3,9 +3,9 @@
 ### IT Support Specialist & Systems Enthusiast | Linux, Networking, Python, Bash & C | 42 Network Alumni
 Vigo, Spain · Open to On-site (Vigo) & Remote Opportunities
 
-[![Portfolio](https://shields.io)](https://www.manuelcrispino.dev)
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Email](https://shields.io)](mailto:manuel.crispino@outlook.com)
+[Portfolio](https://www.manuelcrispino.dev)
+[LinkedIn](https://linkedin.com)
+
 
 ---
 
