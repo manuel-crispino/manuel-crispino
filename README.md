@@ -31,8 +31,8 @@ I am an **IT Support Specialist (Helpdesk N1/N2)** and **Systems Administration*
 
 ## Featured Repositories
 
-- **[libft](https://github.com)** — Custom C standard library rebuilt from scratch (memory manipulation, strings, linked lists) as part of the 42 curriculum.
-- **[push_swap](https://github.com)** — Sorting algorithm implementation in C focused on performance optimization and low-level data structures.
-- **[iot-sensors-app](https://github.com)** — IoT data monitoring and sensor telemetry project.
-- **[Java-and-Python-Fundamentals](https://github.com)** — Core algorithmic exercises, string parsing, and automation utilities.
+- **[libft](https://github.com/manuel-crispino/libft)** — Custom C standard library rebuilt from scratch (memory manipulation, strings, linked lists) as part of the 42 curriculum.
+- **[push_swap](https://github.com/manuel-crispino/push_swap)** — Sorting algorithm implementation in C focused on performance optimization and low-level data structures.
+- **[iot-sensors-app](https://github.com/manuel-crispino/iot-sensors-app)** — IoT data monitoring and sensor telemetry project.
+- **[Java-and-Python-Fundamentals](https://github.com/manuel-crispino/Java-and-Python-Fundamentals.)** — Core algorithmic exercises, string parsing, and automation utilities.
 
