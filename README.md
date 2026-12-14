@@ -1,149 +1,38 @@
-# 👋 Hi, I'm Manuel Crispino
+# Hi, I'm Manuel Crispino
 
-### Software Developer | Java, Python & Backend Engineering | 42 Piscine Graduate
+### IT Support Specialist & Systems Enthusiast | Linux, Networking, Python, Bash & C | 42 Network Alumni
+Vigo, Spain · Open to On-site (Vigo) & Remote Opportunities
 
-🇪🇸 Vigo, Spain · 🌍 Open to Remote & Hybrid Opportunities
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://manuelcrispino.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manuel-crispino)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@manuelcrispino.dev)
-
----
-
-## 👨‍💻 About Me
-
-I'm a **Software Developer focused on building strong software engineering foundations and developing modern enterprise applications.**
-
-My journey combines practical Full-Stack development experience with low-level programming, algorithmic thinking and system fundamentals.
-
-🎓 **42 Piscine Graduate** — Successfully completed the intensive C programming and Unix Shell bootcamp. Developed strong foundations in problem-solving, memory management, algorithms, debugging and Unix environments.
-
-☕🐍 **My current direction is Java & Python Software Engineering.** I'm investing in Java (Object-Oriented Programming, Spring ecosystem, enterprise architecture) alongside Python (type-safe scripting, algorithms, automation and backend tooling).
-
-🎯 My goal is to grow into a well-rounded Software Engineer capable of developing complete applications, from backend services and database architecture to modern frontend interfaces.
-
-Currently preparing for a **Higher Vocational Degree in DAM (Desarrollo de Aplicaciones Multiplataforma)** in Spain.
-
-🌍 **Languages:** Italian 🇮🇹 · Spanish 🇪🇸 · English 🇬🇧 · German 🇩🇪 (B1)
+[![Portfolio](https://shields.io)](https://www.manuelcrispino.dev)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Email](https://shields.io)](mailto:manuel.crispino@outlook.com)
 
 ---
 
-## 🎯 Current Learning Path
+## About Me
 
-My main focus is backend development and software engineering with **Java** and **Python**.
+I am an **IT Support Specialist (Helpdesk N1/N2)** and **Systems Administration** enthusiast focused on troubleshooting, networking, Linux/Windows environments, and process automation.
 
-### ☕🐍 Java, Python & Software Engineering
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=lat-square&logo=python&logoColor=ffdd54)
-![OOP](https://img.shields.io/badge/Object--Oriented_Programming-2C3E50?style=flat-square)
-![Algorithms](https://img.shields.io/badge/Data_Structures_&_Algorithms-6A5ACD?style=flat-square)
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
-
-- Java & Python core fundamentals and Object-Oriented Programming
-- Type safety, generics, collections and data structures
-- Algorithms, string parsing and problem-solving from scratch
-- Exception handling and custom utilities
-- Unit testing (`JUnit` / `assert`) and clean code
-- Maven and modular project organization
-
-### ⚙️ Backend & Enterprise Development
-
-![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![REST](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
-
-- Spring Boot and backend architecture
-- RESTful API development
-- Dependency Injection
-- Spring Data JPA
-- Hibernate and application persistence
-- Authentication and authorization
-
-### 🗄️ Databases & Data Management
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=databricks&logoColor=white)
-
-- Relational database design
-- SQL queries, joins and relationships
-- Database normalization
-- Transactions and data integrity
-- ORM and database integration
-
-### 🌐 Modern Frontend Development
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
-- React and component-based development
-- Angular and enterprise frontend architecture
-- TypeScript and modern JavaScript
-- Frontend/backend integration
-- API consumption and application state
-
-### 🧰 Development Tools & Infrastructure
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-- Git and version control
-- Linux and Unix environments
-- Bash scripting
-- Docker and containerization fundamentals
+- **Google IT Support:** Certified in *Technical Support Fundamentals* (Credential ID: `XN5MLXEB4XG3`) and currently completing the full *Google IT Support Professional Certificate*.
+- **42 Network Alumni (42 Porto & 42 Vienna):** Completed intensive peer-to-peer training in C programming, Unix/Linux shell scripting (Bash), memory management, debugging, and Git workflows.
+- **Systems & Infrastructure Focus:** Preparing for a Higher Vocational Degree in **ASIR** (*Administración de Sistemas Informáticos en Red*) in Spain.
+- **Languages:** Italian (Native) · Spanish (Bilingual) · English (C1) · German (B1/B2).
 
 ---
 
-## 🧠 Engineering Background
+## Technical Skills
 
-My experience goes beyond frameworks.
-
-The 42 Piscine helped me develop a different way of approaching programming:
-
-- Understanding what happens under the hood.
-- Solving problems without relying on libraries for everything.
-- Working with memory and low-level concepts in C.
-- Building algorithms and utilities from scratch.
-- Debugging and reasoning independently.
-
-I believe strong software engineers should understand both **how to build applications and why they work.**
+- **Operating Systems:** Linux (Ubuntu, Debian, CLI, permissions, process & log management), Windows 10/11 (PowerShell, CMD, software & driver management), macOS.
+- **Networking & Infrastructure:** TCP/IP, DNS, DHCP, NAT, OSI Model, network diagnostics (`ping`, `traceroute`, `nslookup`, `netstat`), LAN/Wi-Fi troubleshooting.
+- **Scripting & Low-Level:** Python, Bash, C, SQL (PostgreSQL, MySQL).
+- **Web & Server Administration:** DNS configuration, SSL certificates, backups, Linux hosting environments, Git/GitHub, REST APIs.
 
 ---
 
-## 🚀 Featured Projects
+## Featured Repositories
 
-### ☕🐍 Java & Python Fundamentals
-
-My current software engineering learning journey.
-
-A dual-language collection of 42-style exercises in **Java** and **Python**, focused on rebuilding core utilities (such as `printf` format parsers) from scratch, mastering language fundamentals, practicing OOP and type safety, and validating edge cases with automated tests.
-
-🔗 [https://github.com](https://github.com)
-
-### 🌐 MC Software Lab
-
-My personal development portfolio, showcasing practical software projects, web applications and business automation solutions.
-
-🔗 [manuelcrispino.dev](https://manuelcrispino.dev)
-
----
-
-## 🌱 My Goal
-
-To become a versatile Software Engineer with strong foundations in:
-
-**Java · Python · Spring Boot · Backend Architecture · SQL · Databases · React · Angular · Software Design**
-
----
-
-<h3 align="center">✨ My Technical Learning</h3>
-
-<p align="center">
-  <em>Understand the fundamentals. Build with purpose. Keep improving.</em> 🚀
-</p>
+- **[libft](https://github.com)** — Custom C standard library rebuilt from scratch (memory manipulation, strings, linked lists) as part of the 42 curriculum.
+- **[push_swap](https://github.com)** — Sorting algorithm implementation in C focused on performance optimization and low-level data structures.
+- **[iot-sensors-app](https://github.com)** — IoT data monitoring and sensor telemetry project.
+- **[Java-and-Python-Fundamentals](https://github.com)** — Core algorithmic exercises, string parsing, and automation utilities.
 
